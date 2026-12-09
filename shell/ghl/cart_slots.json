@@ -1025,32 +1025,34 @@
  },
  {
   "id": "6af4b5f93bfa59a22cc4157a",
-  "name": "PAID · 01 · your Discovery Call time is open again",
+  "name": "PAID · 01 · your Discovery Call booking was canceled",
   "slots": {
-   "subject": "Your Discovery Call time is open again",
-   "preheader": "Calls are booked after payment. Here's the link to book it again.",
-   "eyebrow": "Time released",
-   "headline": "Your Discovery Call time",
-   "headline_accent": "is open again.",
+   "subject": "{{contact.first_name}}, still want your Discovery Call?",
+   "preheader": "No payment came through, so your booking was canceled. Want to book again?",
+   "eyebrow": "Booking canceled",
+   "headline": "Your Discovery Call",
+   "headline_accent": "was canceled.",
    "kind": "client",
-   "body_html": "<p>Hi {{contact.first_name}},</p><p>Thanks for picking a time for a Discovery Call with me. Calls are booked after payment, and we couldn't find a payment for this booking, so the time is open again.</p><p>It's $150 for 30 minutes, credited toward your build if you buy it within 14 days. Right after checkout you'll pick your time on the calendar.</p><p>Already paid with a different email? Just reply and we'll put your time back.</p>",
+   "body_html": "<p>Hi {{contact.first_name}},</p><p>Thanks for picking a time for a Discovery Call with me. Calls are booked after payment, and no payment came through for this one. So the booking was canceled and that time is open again.</p><p>It's $150 for 30 minutes, credited toward your build if you buy it within 14 days. Right after checkout you'll pick your time on the calendar.</p>",
    "button_label": "Pay and book my call",
-   "button_url": "https://www.fanbasis.com/agency-checkout/jupiter-revenue-systems/2lVk1"
+   "button_url": "https://ekaistone.com/discovery-call",
+   "after_button_html": "<p>Already paid with a different email? Reply and I'll put your booking back.</p>"
   }
  },
  {
   "id": "6af4b5f96291c3dcbe476cde",
-  "name": "PAID · 02 · your Strategy Session time is open again",
+  "name": "PAID · 02 · your Strategy Session booking was canceled",
   "slots": {
-   "subject": "Your Strategy Session time is open again",
-   "preheader": "Your time was held for 30 minutes. Here's the link to book it again.",
-   "eyebrow": "Time released",
-   "headline": "Your Strategy Session time",
-   "headline_accent": "is open again.",
+   "subject": "{{contact.first_name}}, still want your Strategy Session?",
+   "preheader": "No payment came through, so your booking was canceled. Want a new time?",
+   "eyebrow": "Booking canceled",
+   "headline": "Your Strategy Session",
+   "headline_accent": "was canceled.",
    "kind": "client",
-   "body_html": "<p>Hi {{contact.first_name}},</p><p>Thanks for picking a time for a Strategy Session with me. Your time was held for 30 minutes, and we couldn't find a payment for it, so it's open again.</p><p>It's $750 for 60 minutes with me, for clarity and alignment. Pick a new time, then pay to confirm.</p><p>Already paid with a different email? Just reply and we'll put your time back.</p>",
+   "body_html": "<p>Hi {{contact.first_name}},</p><p>I held your Strategy Session for 30 minutes, but no payment came through. So the booking was canceled and that time is open again.</p><p>Still want it? Pick a new time below, or just reply \"yes\" and I'll help you lock one in.</p>",
    "button_label": "Pick a new time",
-   "button_url": "https://ekaistone.com/strategy-session"
+   "button_url": "https://ekaistone.com/strategy-session#cal",
+   "after_button_html": "<p>Already paid with a different email? Reply and I'll put your booking back.</p>"
   }
  }
 ]

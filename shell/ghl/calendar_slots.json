@@ -208,11 +208,12 @@
    "eyebrow": "Time held",
    "headline": "Your Strategy Session",
    "headline_accent": "is on my calendar.",
-   "body_html": "<p>Hi {{contact.first_name}},</p><p>I'm holding <b>{{appointment.start_time}}</b> for you for 30 minutes. Confirm it with your payment and the time is yours.</p><p>You'll leave the call clear on where AI fits in your business and which offer to grow first.</p><p>Start a Seven Star Build within 14 days and the full $750 comes off it.</p><p>Already paid? You're set. Join here: <a href=\"{{appointment.meeting_location}}\">your call link</a></p><p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>",
+   "body_html": "<p>Hi {{contact.first_name}},</p><p>I'm holding <b>{{appointment.start_time}}</b> for you for 30 minutes. Confirm it with your payment and the time is yours.</p><p>You'll leave the call clear on where AI fits in your business and which offer to grow first.</p><p>Start a Seven Star Build within 14 days and the full $750 comes off it.</p>",
    "button_label": "Confirm my time · $750",
    "button_url": "https://ekaistone.com/strategy-session/confirm?tier=session",
    "kind": "client",
-   "live_body_source": "shell/ghl/calendar_bodies/strategy_session_2026-12-07.json (live bodies, built by gen_cal.py; notes shown as small lines under the button live)"
+   "live_body_source": "since v2.0 (2026-12-08) these slots render the live layout: notes sit under the button via after_button_html. 12-07 history: calendar_bodies/strategy_session_2026-12-07.json",
+   "after_button_html": "<p>Already paid? You're set. Join here: <a href=\"{{appointment.meeting_location}}\">your call link</a></p><p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>"
   }
  },
  {
@@ -236,11 +237,12 @@
    "eyebrow": "Reminder",
    "headline": "Your Strategy Session",
    "headline_accent": "is coming up.",
-   "body_html": "<p>Hi {{contact.first_name}},</p><p>Your 60 minute Strategy Session with me is on <b>{{appointment.start_time}}</b>.</p><p>Come with your goals and the one question you most want answered. You'll leave clear on where AI fits in your business and which offer to grow first.</p><p>Haven't sent your brief yet? <a href=\"https://ekaistone.com/strategy-session/booked\">Send it here</a> so we skip the background and spend the whole call on your plan.</p><p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>",
+   "body_html": "<p>Hi {{contact.first_name}},</p><p>Your 60 minute Strategy Session with me is on <b>{{appointment.start_time}}</b>.</p><p>Come with your goals and the one question you most want answered. You'll leave clear on where AI fits in your business and which offer to grow first.</p><p>Haven't sent your brief yet? <a href=\"https://ekaistone.com/strategy-session/booked\">Send it here</a> so we skip the background and spend the whole call on your plan.</p>",
    "button_label": "Join the call",
    "button_url": "{{appointment.meeting_location}}",
    "kind": "client",
-   "live_body_source": "shell/ghl/calendar_bodies/strategy_session_2026-12-07.json (live bodies, built by gen_cal.py; notes shown as small lines under the button live)"
+   "live_body_source": "since v2.0 (2026-12-08) these slots render the live layout: notes sit under the button via after_button_html. 12-07 history: calendar_bodies/strategy_session_2026-12-07.json",
+   "after_button_html": "<p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>"
   }
  },
  {
@@ -283,11 +285,12 @@
    "eyebrow": "Time held",
    "headline": "Your Strategy Session + Playbook",
    "headline_accent": "is on my calendar.",
-   "body_html": "<p>Hi {{contact.first_name}},</p><p>I'm holding <b>{{appointment.start_time}}</b> for you for 30 minutes. Confirm it with your payment and the time is yours.</p><p>90 minutes with me, then your step by step action plan within 72 hours.</p><p>Start a Seven Star Build within 14 days and the full $2,500 comes off it.</p><p>Already paid? You're set. Join here: <a href=\"{{appointment.meeting_location}}\">your call link</a></p><p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>",
+   "body_html": "<p>Hi {{contact.first_name}},</p><p>I'm holding <b>{{appointment.start_time}}</b> for you for 30 minutes. Confirm it with your payment and the time is yours.</p><p>90 minutes with me, then your step by step action plan within 72 hours.</p><p>Start a Seven Star Build within 14 days and the full $2,500 comes off it.</p>",
    "button_label": "Confirm my time · $2,500",
    "button_url": "https://ekaistone.com/strategy-session/confirm?tier=playbook",
    "kind": "client",
-   "live_body_source": "shell/ghl/calendar_bodies/strategy_session_2026-12-07.json (live bodies, built by gen_cal.py; notes shown as small lines under the button live)"
+   "live_body_source": "since v2.0 (2026-12-08) these slots render the live layout: notes sit under the button via after_button_html. 12-07 history: calendar_bodies/strategy_session_2026-12-07.json",
+   "after_button_html": "<p>Already paid? You're set. Join here: <a href=\"{{appointment.meeting_location}}\">your call link</a></p><p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>"
   }
  },
  {
@@ -311,11 +314,12 @@
    "eyebrow": "Reminder",
    "headline": "Your Strategy Session + Playbook",
    "headline_accent": "is coming up.",
-   "body_html": "<p>Hi {{contact.first_name}},</p><p>Your 90 minute Strategy Session + Playbook with me is on <b>{{appointment.start_time}}</b>.</p><p>Come with your goals and the one question you most want answered. Your step by step action plan follows within 72 hours.</p><p>Haven't sent your brief yet? <a href=\"https://ekaistone.com/strategy-session/booked?tier=playbook\">Send it here</a> so we skip the background and spend the whole call on your plan.</p><p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>",
+   "body_html": "<p>Hi {{contact.first_name}},</p><p>Your 90 minute Strategy Session + Playbook with me is on <b>{{appointment.start_time}}</b>.</p><p>Come with your goals and the one question you most want answered. Your step by step action plan follows within 72 hours.</p><p>Haven't sent your brief yet? <a href=\"https://ekaistone.com/strategy-session/booked?tier=playbook\">Send it here</a> so we skip the background and spend the whole call on your plan.</p>",
    "button_label": "Join the call",
    "button_url": "{{appointment.meeting_location}}",
    "kind": "client",
-   "live_body_source": "shell/ghl/calendar_bodies/strategy_session_2026-12-07.json (live bodies, built by gen_cal.py; notes shown as small lines under the button live)"
+   "live_body_source": "since v2.0 (2026-12-08) these slots render the live layout: notes sit under the button via after_button_html. 12-07 history: calendar_bodies/strategy_session_2026-12-07.json",
+   "after_button_html": "<p>Need a different time? <a href=\"{{appointment.reschedule_link}}\">Reschedule here</a>.</p>"
   }
  },
  {

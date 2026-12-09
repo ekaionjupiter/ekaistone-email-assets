@@ -124,7 +124,7 @@ function legacyToSlots(html) {
     if (b.type === 'button') { parts.push('<p><a href="' + b.href + '"><b>' + b.label + ' &rarr;</b></a></p>'); return; }
     if (b.type === 'label') { parts.push('<h3>' + ex(b.text) + '</h3>'); return; }
     if (b.type === 'quote') { parts.push('<blockquote>' + b.html + '</blockquote>'); return; }
-    if (b.type === 'code') { parts.push('<p style="margin:0 0 22px 0;font-family:Menlo,Consolas,monospace;font-size:36px;letter-spacing:.3em;font-weight:600;color:#04070D;background:#E6EFD2;border-radius:12px;padding:16px 0;text-align:center;">' + ex(b.text) + '</p>'); return; }
+    if (b.type === 'code') { parts.push('<p style="margin:0 0 22px 0;font-family:Menlo,Consolas,monospace;font-size:36px;letter-spacing:.3em;font-weight:600;color:#0D1626;background:#EAF2FF;border-radius:12px;padding:16px 0;text-align:center;">' + ex(b.text) + '</p>'); return; }
     if (b.type === 'list') { parts.push(b.html); return; }
     if (b.type === 'p') parts.push('<p>' + b.html.replace(/^Ref (\S+) · ekaistone\.com$/, 'Ref $1') + '</p>');
   });
